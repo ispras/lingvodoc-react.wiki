@@ -1,5 +1,4 @@
-Welcome to the lingvodoc-react wiki!
-
+[Плейлист](https://www.youtube.com/playlist?list=PL5cBzMoPJgCX3TuCxnRpSTaJy316OtYPq&disable_polymer=true)
 ### Общее:
 1. [Регистрация в системе](/ispras/lingvodoc-react/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5)
 1. [Авторизация](/ispras/lingvodoc-react/wiki/Авторизация)
@@ -15,5 +14,5 @@ Welcome to the lingvodoc-react wiki!
 1. [Скачивание звуков, у которых отсутствует разметка](/ispras/lingvodoc-react/wiki/Скачивание-звуков,-у-которых-отсутствует-разметка)
 
 ### Работа с корпусами:
-1. Создание корпуса
-1. Конвертирование разметки в словарь
+1. [Создание корпусов](/ispras/lingvodoc-react/wiki/Создание-корпусов)
+1. [Конвертация разметки в словарь](/ispras/lingvodoc-react/wiki/Конвертация-разметки-в-словарь)
