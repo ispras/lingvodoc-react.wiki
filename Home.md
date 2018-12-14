@@ -22,5 +22,5 @@
 1. [Хранилище карт](/ispras/lingvodoc-react/wiki/Хранилище-карт)
 
 ### Пополнение базы инструкций:
-1. [На примере хранилища карт](/ispras/lingvodoc-react/wiki/Хранилище-карт)
+1. [На примере хранилища карт](/ispras/lingvodoc-react/wiki/Пополнение-базы-инструкций-на-примере-хранилища)
 2. [На примере официальной документации github](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/)
