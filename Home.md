@@ -20,3 +20,7 @@
 ### Поиск:
 1. [Основные функции поиска](/ispras/lingvodoc-react/wiki/Основные-функции-поиска)
 1. [Хранилище карт](/ispras/lingvodoc-react/wiki/Хранилище-карт)
+
+### Пополнение базы инструкций:
+1. [На примере хранилища карт](/ispras/lingvodoc-react/wiki/Хранилище-карт)
+2. [На примере официальной документации github](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/)
