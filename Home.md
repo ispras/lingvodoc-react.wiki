@@ -24,3 +24,6 @@
 ### Пополнение базы инструкций:
 1. [На примере хранилища карт](/ispras/lingvodoc-react/wiki/Пополнение-базы-инструкций-на-примере-хранилища)
 2. [На примере официальной документации github](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/)
+
+### ЛингвоДок новые возможности проверки и анализа материала:
+1. [ЛингвоДок новые возможности: сбор материала](https://github.com/ispras/lingvodoc-react/wiki/%D0%9B%D0%B8%D0%BD%D0%B3%D0%B2%D0%BE%D0%94%D0%BE%D0%BA-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8:-%D1%81%D0%B1%D0%BE%D1%80-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0)
