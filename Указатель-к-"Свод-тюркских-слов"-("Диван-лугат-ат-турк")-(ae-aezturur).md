@@ -1,5 +1,0 @@
-![01](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31536/Page_00001.jpg)
-![02](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31538/Page_00002.jpg)
-![03](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31539/Page_00003.jpg)
-![04](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31540/Page_00004.jpg)
-![05](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31541/Page_00005.jpg)
