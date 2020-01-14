@@ -1,3 +1,6 @@
+# Указатель к "Свод тюркских слов" ("Диван лугат ат турк") 
+Выполнено при поддержке гранта РФФИ 19 012 00161а "Словарь Махмуда Кашгарского как источник по истории лексики, грамматики и фонетики тюркских языков и диалектов"
+
 ![011](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31542/Page_00001.jpg)
 ![022](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31544/Page_00002.jpg)
 ![033](http://lingvodoc.ispras.ru/objects/userblobs/image/2872/31545/Page_00003.jpg)
