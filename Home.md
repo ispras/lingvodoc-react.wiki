@@ -1,4 +1,8 @@
 [Плейлист](https://www.youtube.com/playlist?list=PL5cBzMoPJgCX3TuCxnRpSTaJy316OtYPq&disable_polymer=true)
+
+### Записи семинара Лаборатории "Лингвистические платформы" по рук. Ю.В.Норманской
+1. [Ознакомительная лекция по ЛинговоДоку, 29.10.2020, Норманская Ю. В.](https://github.com/ispras/lingvodoc-react/wiki/Ознакомительная-лекция-по-ЛингвоДоку)
+2. [Морфологические особенности перевода «Закона Божия», 06.11.2020, Безенова М. П.](https://github.com/ispras/lingvodoc-react/wiki/Морфологические-особенности-перевода-Закона-Божия)
 ### Общее:
 1. [Регистрация в системе](/ispras/lingvodoc-react/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5)
 1. [Авторизация](/ispras/lingvodoc-react/wiki/Авторизация)
@@ -31,6 +35,3 @@
 2. [ЛингвоДок новые возможности: проверка материала и возможности выявления ошибок](https://github.com/ispras/lingvodoc-react/wiki/%D0%9B%D0%B8%D0%BD%D0%B3%D0%B2%D0%BE%D0%94%D0%BE%D0%BA-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8:-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0-%D0%B8-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%88%D0%B8%D0%B1%D0%BE%D0%BA)
 3. [ЛингвоДок новые возможности: результаты анализа](https://github.com/ispras/lingvodoc-react/wiki/%D0%9B%D0%B8%D0%BD%D0%B3%D0%B2%D0%BE%D0%94%D0%BE%D0%BA-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8:-%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0)
 
-### Семинары и лекции
-1. [Ознакомительная лекция по ЛинговоДоку, 29.10.2020, Норманская Ю. В.](https://github.com/ispras/lingvodoc-react/wiki/Ознакомительная-лекция-по-ЛингвоДоку)
-2. [Морфологические особенности перевода «Закона Божия», 06.11.2020, Безенова М. П.](https://github.com/ispras/lingvodoc-react/wiki/Морфологические-особенности-перевода-Закона-Божия)
