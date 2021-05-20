@@ -1,5 +1,7 @@
 [Плейлист](https://www.youtube.com/playlist?list=PL5cBzMoPJgCX3TuCxnRpSTaJy316OtYPq&disable_polymer=true)
 
+["LingvoDoc" options](https://github.com/ispras/lingvodoc-react/wiki/%22LingvoDoc%22-options)
+
 ### Записи семинара Лаборатории "Лингвистические платформы" под рук. Ю.В.Норманской
 1. [Ознакомительная лекция по ЛинговоДоку, 29.10.2020, Норманская Ю. В.](https://github.com/ispras/lingvodoc-react/wiki/Ознакомительная-лекция-по-ЛингвоДоку)
 2. [Морфологические особенности перевода «Закона Божия», 06.11.2020, Безенова М. П.](https://github.com/ispras/lingvodoc-react/wiki/Морфологические-особенности-перевода-Закона-Божия)
