@@ -10,4 +10,4 @@
   - В следующем окне выбрать Converting DBF's to text files/delimeted (обычно второй пункт в выпадающем списке)
   - В следующем окне в поле Delimiter вбить пять решёток `#####`, поле Parentheses оставить пустым и в поле Encoding выбрать UTF-8
 
-3. Далее следуйте [видеоинструкции](https://youtu.be/tp3i1pfh6Cc)
+2. Далее следуйте [видеоинструкции](https://youtu.be/tp3i1pfh6Cc)
