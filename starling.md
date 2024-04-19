@@ -1,13 +1,21 @@
 1. Преобразуйте ваши словари Starling в формат .csv
 
-ВНИМАНИЕ: могут быть проблемы, связанные с экспортером файлов в Starling, дополнительная информация собрана [здесь](https://github.com/ispras/lingvodoc-react/issues/1118).
-
 На данный момент конвертация в формат .csv стандартными шагами не вызывает проблем с использованием версии приложения [2.7.0-b56624d](https://starlingdb.org/download/star4win-2.7.0-b56624d.exe) в операционной системе Windows 10 Pro.
 
+![2024-04-19_15-00-28 (2)](https://github.com/ispras/lingvodoc-react/assets/18721530/71c67c56-85f2-4b3c-b67d-61ab2a54cdd1)
+
 Последовательность шагов:
-  - В верхнем меню нажать Assist и выбрать в выпавшем окне Procedures
-  - В следующем окне выбрать CONVERT
-  - В следующем окне выбрать Converting DBF's to text files/delimeted (обычно второй пункт в выпадающем списке)
-  - В следующем окне в поле Delimiter вбить пять решёток `#####`, поле Parentheses оставить пустым и в поле Encoding выбрать UTF-8
+  - Откройте программу Starling
+  - В верхнем меню нажмите Assist и выберите Procedures
+  - В следующем окне выберите CONVERT
+  - В следующем окне выберите Converting DBF's to text files/delimeted (обычно второй пункт в выпадающем списке)
+
+![2024-04-19_15-02-05](https://github.com/ispras/lingvodoc-react/assets/18721530/71457af6-b0a5-44ae-94c0-f32afa1452cb)
+
+  - В следующем окне кликните кнопку сверху для выбора файла базыданных в поле Delimiter вбить пять решёток `#####`, поле Parentheses оставить пустым и в поле Encoding выбрать UTF-8
+
+![2024-04-19_15-05-26](https://github.com/ispras/lingvodoc-react/assets/18721530/403d3045-cc55-4642-ae67-521d30556aff)
 
 2. Далее следуйте [видеоинструкции](https://youtu.be/tp3i1pfh6Cc)
+
+ВНИМАНИЕ: в случае проблем, связанных с экспортером файлов в Starling, дополнительную информацию можно найти [здесь](https://github.com/ispras/lingvodoc-react/issues/1118).
