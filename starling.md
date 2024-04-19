@@ -8,7 +8,7 @@
   - Откройте программу Star4win (Starling)
   - В верхнем меню нажмите Assist и выберите Procedures
   - В следующем окне выберите CONVERT
-  - Далее выберите Converting DBF's to text files/delimeted (обычно второй пункт в выпадающем списке)
+  - Далее выберите Converting DBF's to text files/delimeted (обычно второй пункт в выпадающем списке), нажмите OK
 
 ![2024-04-19_15-02-05](https://github.com/ispras/lingvodoc-react/assets/18721530/71457af6-b0a5-44ae-94c0-f32afa1452cb)
 
