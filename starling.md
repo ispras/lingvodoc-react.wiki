@@ -14,8 +14,7 @@
 
   - В диалоговом окне кликните кнопку сверху для выбора файла базы данных, либо введите имя файла вручную
 
-![2024-04-19_15-05-26](https://github.com/ispras/lingvodoc-react/assets/18721530/403d3045-cc55-4642-ae67-521d30556aff)
-<img width="1153" height="718" alt="323952056-403d3045-cc55-4642-ae67-521d30556aff" src="https://github.com/user-attachments/assets/8771a18f-2f75-451b-a556-367d5d9187b5" />
+<img width="1153" height="718" alt="323952056-403d3045-cc55-4642-ae67-521d30556aff png_orig" src="https://github.com/user-attachments/assets/06b7bb60-d62e-4258-bdf3-cf09b98417b8" />
 
   - В поле Target file введите имя конечного файла, в поле Delimiter вбейте пять решёток `#####`, поле Parentheses оставить пустым и в поле Encoding выбрать UTF-8
 
